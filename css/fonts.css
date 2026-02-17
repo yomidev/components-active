@@ -1,4 +1,9 @@
+@import url("https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght,YOPQ@100..900,300&display=swap");
 @font-face {
   font-family: "Figtree";
   src: url("../fonts/Figtree-VariableFont_wght.ttf");
+}
+@font-face {
+  font-family: "Hanken";
+  src: url("../fonts/HankenGrotesk-VariableFont_wght.ttf");
 }
